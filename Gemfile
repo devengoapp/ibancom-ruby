@@ -5,8 +5,6 @@ source "https://rubygems.org"
 # Specify your gem's dependencies in ibancom.gemspec
 gemspec
 
-gem "guard", "~> 2.21"
-gem "guard-rspec", "~> 4.7"
 gem "rake", "~> 13.3"
 gem "rspec", "~> 3.13"
 gem "rubocop", "~> 1.92"
