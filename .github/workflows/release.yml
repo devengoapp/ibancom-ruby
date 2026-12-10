@@ -56,7 +56,7 @@ jobs:
         run: git merge-base --is-ancestor "$GITHUB_SHA" origin/main
       - name: Set up Ruby
         # yamllint disable-line rule:line-length
-        uses: ruby/setup-ruby@145243922b4465b78e04dd66294782c7de45901f  # v1.345.0
+        uses: ruby/setup-ruby@13841a643d859a0b8166ebb0211afbf488121be4  # v1.346.0
       # No bundler cache: a poisoned cache would end up in the published gem.
       - name: Install dependencies
         run: bundle install
